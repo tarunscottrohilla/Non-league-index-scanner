@@ -3,3 +3,4 @@ google-auth
 google-genai
 requests
 beautifulsoup4
+curl_cffi
